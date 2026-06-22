@@ -1,0 +1,41 @@
+{
+  "embeddings": {
+    "model": "all-MiniLM-L6-v2",
+    "dimension": 384,
+    "cache_enabled": true
+  },
+  "retrieval": {
+    "top_k": 5,
+    "similarity_threshold": 0.35,
+    "escalation_threshold": 0.28,
+    "min_chunk_size": 50,
+    "bm25_weight": 0.35,
+    "vector_weight": 0.65
+  },
+  "escalation": {
+    "keywords": [
+      "lawsuit", "legal action", "attorney", "lawyer", "sue", "court",
+      "fraud", "chargeback", "dispute", "regulatory", "gdpr request",
+      "data breach", "account hacked", "stolen", "refund", "cancel account"
+    ],
+    "low_confidence_threshold": 3,
+    "max_turns_without_escalation": 6,
+    "dissatisfaction_threshold": 2
+  },
+  "llm": {
+    "model": "claude-sonnet-4-6",
+    "max_tokens": 700,
+    "context_window": 8,
+    "retry_attempts": 3,
+    "retry_backoff": 1.5
+  },
+  "rate_limit": {
+    "requests_per_minute": 30,
+    "max_message_length": 4000
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "support_agent.log",
+    "console_output": true
+  }
+}

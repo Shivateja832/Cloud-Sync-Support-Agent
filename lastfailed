@@ -1,0 +1,10 @@
+{
+  "tests/test_agent.py::TestPersonaDetection": true,
+  "tests/test_agent.py::TestSentimentAnalysis": true,
+  "tests/test_agent.py::TestEscalationLogic": true,
+  "tests/test_agent.py::TestConfidenceScoring": true,
+  "tests/test_agent.py::TestConversationMemory": true,
+  "tests/test_agent.py::TestRateLimiter": true,
+  "tests/test_agent.py::TestDocumentLoading": true,
+  "tests/test_agent.py::TestIntegration": true
+}
